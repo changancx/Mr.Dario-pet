@@ -1,0 +1,25 @@
+{
+  "characterId": "person-1",
+  "action": "centipede_right",
+  "source": "preview/centipede_right.png",
+  "spriteSize": 112,
+  "key": "#000000",
+  "transparencyMode": "chroma-key",
+  "coverage": 0.36567743149883497,
+  "anchors": {
+    "explicit": true,
+    "direction": "right",
+    "head": [
+      0.7,
+      0.42
+    ],
+    "mouth": [
+      0.74,
+      0.48
+    ],
+    "rear": [
+      0.36,
+      0.4
+    ]
+  }
+}

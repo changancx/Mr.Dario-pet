@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "phrases": {
+    "dad": "爸爸！",
+    "grandpa": "爷爷！"
+  },
+  "hotkeys": {
+    "dad": "CommandOrControl+Alt+B",
+    "grandpa": "CommandOrControl+Alt+G",
+    "centipede": "CommandOrControl+Alt+C",
+    "poopChase": "CommandOrControl+Alt+E",
+    "chase": "CommandOrControl+Alt+C",
+    "pause": "CommandOrControl+Alt+P",
+    "pauseFallback": "CommandOrControl+Shift+Alt+P"
+  },
+  "freeRoam": {
+    "speedMin": 34,
+    "speedMax": 72,
+    "turnIntervalMs": 3200
+  },
+  "motion": {
+    "maxSpeed": 115,
+    "maxAcceleration": 180,
+    "arrivalTolerance": 1,
+    "trailSampleDistance": 3
+  },
+  "randomDad": {
+    "enabled": false,
+    "minDelayMs": 9000,
+    "maxDelayMs": 22000
+  },
+  "groupShout": {
+    "enabled": true,
+    "stayInPlace": true,
+    "gatherSpeed": 110,
+    "kneelDelayMs": 350,
+    "frameDurationMs": 1400,
+    "skippedReason": null
+  },
+  "centipede": {
+    "enabled": true,
+    "maxSpeed": 115,
+    "maxAcceleration": 180,
+    "followStrength": 2.4,
+    "gap": 7,
+    "poopCursor": true,
+    "flies": true,
+    "slime": true,
+    "exitShout": true
+  },
+  "poopChase": {
+    "enabled": false,
+    "leaderId": null,
+    "followerIds": [],
+    "maxSpeed": 105,
+    "maxAcceleration": 170,
+    "followStrength": 2.2,
+    "deadZone": 32,
+    "gap": 7,
+    "dropDistance": 88,
+    "minDropIntervalMs": 650,
+    "initialDropDelayMs": 250,
+    "dropVisibleBeforeEatMs": 650,
+    "poopDurationMs": 650,
+    "eatRadius": 48,
+    "eatDurationMs": 420,
+    "consumedDelayMs": 240,
+    "roundResetDelayMs": 600,
+    "maxDroppings": 1,
+    "droppingTtlMs": 20000,
+    "relaySpeed": 135,
+    "cursorPoopMaxSpeed": 145,
+    "mouthHoldMs": 520,
+    "poopSize": 48,
+    "stinkSize": 28,
+    "skippedReason": null
+  },
+  "prankEffects": {
+    "enabled": true
+  }
+}

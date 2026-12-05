@@ -1,0 +1,10 @@
+{
+  "characterId": "person-1",
+  "action": "idle_right",
+  "source": "preview/idle_right.png",
+  "spriteSize": 112,
+  "key": "#000000",
+  "transparencyMode": "chroma-key",
+  "coverage": 0.21951993306477866,
+  "anchors": null
+}

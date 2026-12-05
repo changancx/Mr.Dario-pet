@@ -1,0 +1,14 @@
+{
+  "characterId": "person-1",
+  "action": "crawl_left_2",
+  "source": "preview/crawl_left_2.png",
+  "spriteSize": 112,
+  "key": "#000000",
+  "transparencyMode": "chroma-key",
+  "coverage": 0.28023790972953944,
+  "derivedFrom": {
+    "action": "crawl_right_2",
+    "transform": "horizontal-flip"
+  },
+  "anchors": null
+}

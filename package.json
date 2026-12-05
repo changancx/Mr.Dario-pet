@@ -1,0 +1,22 @@
+{
+  "name": "love-roommate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "休闲绅士 desktop pet",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/behavior-engine.test.mjs tests/performance-v2.test.mjs tests/performance-audit.test.mjs tests/config.test.mjs tests/security.test.mjs tests/validate-project.test.mjs",
+    "validate": "node tools/validate-project.mjs",
+    "build:current": "node tools/package-current.mjs",
+    "build:win": "node tools/package-current.mjs",
+    "build:mac": "node tools/package-current.mjs"
+  },
+  "devDependencies": {
+    "electron": "41.0.2"
+  },
+  "petBuild": {
+    "appId": "com.codex.love.roommate",
+    "productName": "休闲绅士"
+  }
+}

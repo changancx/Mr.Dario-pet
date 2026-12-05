@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "app": {
+    "name": "休闲绅士",
+    "id": "com.codex.love.roommate",
+    "version": "1.0.0"
+  },
+  "render": {
+    "spriteSize": 112,
+    "windowSize": 180,
+    "effectSize": 32,
+    "alwaysOnTop": true
+  },
+  "characters": [
+    {
+      "id": "person-1",
+      "displayName": "1号",
+      "hueRotate": 0
+    }
+  ],
+  "selection": {
+    "mode": "all",
+    "userCharacterId": null,
+    "prankExcludedCharacterIds": [],
+    "chaseVariant": "cursor-centipede",
+    "groupShoutSkippedReason": null,
+    "chaseSkippedReason": null
+  },
+  "packaging": {
+    "windowsTarget": "portable",
+    "macTarget": "dir",
+    "macArch": "arm64"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "characterId": "person-1",
+  "action": "kneel_shout_1",
+  "source": "preview/kneel_shout_1.png",
+  "spriteSize": 112,
+  "key": "#000000",
+  "transparencyMode": "chroma-key",
+  "coverage": 0.3370075225830078,
+  "anchors": null
+}
